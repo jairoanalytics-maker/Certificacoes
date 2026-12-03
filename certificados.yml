@@ -10,6 +10,7 @@
 #   data: 2025-08          # ano-mês de conclusão
 #   horas: 40              # carga horária
 #   link_validacao: https://...   # opcional: link oficial de verificação
+#   curto: Nome curto      # opcional: aparece no selo do perfil
 #
 # Se você subir um arquivo e não colocar aqui, ele aparece mesmo assim,
 # usando o nome do arquivo como título.
@@ -17,30 +18,35 @@
 # ------------------------------------------------------------ TI
 - arquivo: certificados/ti/dio-dashboard-porsche-agentes-de-ia.pdf
   titulo: Criando uma Dashboard da Porsche com Agentes de IA
+  curto: Dashboard com Agentes de IA
   instituicao: DIO
   data: 2026-12-02
   horas: 2
 
 - arquivo: certificados/ti/dio-principios-do-git-e-github.pdf
   titulo: Princípios do Git e GitHub
+  curto: Git e GitHub
   instituicao: DIO
   data: 2026-12-01
   horas: 1
 
 - arquivo: certificados/ti/dio-fundamentos-da-ia-moderna.pdf
   titulo: "Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes"
+  curto: Fundamentos da IA Moderna
   instituicao: DIO
   data: 2026-11-29
   horas: 2
 
 - arquivo: certificados/ti/itau-dio-bootcamp-java-com-ia.pdf
   titulo: Bootcamp Itaú – Java com Inteligência Artificial (boas-vindas)
+  curto: Java com IA
   instituicao: Itaú · DIO
   data: 2026-11-28
   horas: 1
 
 - arquivo: certificados/ti/fm2s-power-bi.pdf
   titulo: Power BI
+  curto: Power BI
   instituicao: FM2S Educação e Consultoria
   data: 2026-11-16
   horas: 17
@@ -48,24 +54,28 @@
 
 - arquivo: certificados/ti/wolfram-visual-explorations-in-data-science.pdf
   titulo: Visual Explorations in Data Science
+  curto: Visual Data Science
   instituicao: Wolfram U
   data: 2026-10
   horas: 4
 
 - arquivo: certificados/ti/wolfram-visual-exploration-of-data-level-1.pdf
   titulo: Visual Exploration of Data — Level 1
+  curto: Visual Exploration of Data · L1
   instituicao: Wolfram U
   data: 2026-10
   horas: 4
 
 - arquivo: certificados/ti/fgv-ia-generativa-e-chatgpt.pdf
   titulo: "IA Generativa e o ChatGPT: Potencializando o Trabalho e Ganhando Eficiência"
+  curto: IA Generativa e ChatGPT
   instituicao: FGV Online
   data: 2026-09-28
   horas: 1
 
 - arquivo: certificados/ti/helsinki-elements-of-ai.jpg
   titulo: Elements of AI
+  curto: Elements of AI
   instituicao: University of Helsinki · MinnaLearn
   data: 2026-09-22
   carga: 2 ECTS
@@ -74,6 +84,7 @@
 # ------------------------------------------------------------ Engenharia de Produção
 - arquivo: certificados/engenharia/fm2s-lean-seis-sigma-green-belt.pdf
   titulo: Certificação Lean Seis Sigma Green Belt
+  curto: Lean Seis Sigma Green Belt
   instituicao: FM2S Educação e Consultoria
   data: 2026-09-09
   horas: 60
@@ -81,6 +92,7 @@
 
 - arquivo: certificados/engenharia/fm2s-comunicacao-assertiva.pdf
   titulo: Comunicação Assertiva
+  curto: Comunicação Assertiva
   instituicao: FM2S Educação e Consultoria
   data: 2026-09-09
   horas: 8
@@ -88,6 +100,7 @@
 
 - arquivo: certificados/engenharia/fm2s-gestao-de-processos.pdf
   titulo: Gestão de Processos
+  curto: Gestão de Processos
   instituicao: FM2S Educação e Consultoria
   data: 2026-09-08
   horas: 15
@@ -95,6 +108,7 @@
 
 - arquivo: certificados/engenharia/fm2s-oee.pdf
   titulo: OEE – Indicador de Efetividade Global
+  curto: OEE
   instituicao: FM2S Educação e Consultoria
   data: 2026-09-08
   horas: 9
@@ -102,6 +116,7 @@
 
 - arquivo: certificados/engenharia/fm2s-programa-5s.pdf
   titulo: Programa 5S
+  curto: Programa 5S
   instituicao: FM2S Educação e Consultoria
   data: 2026-09-08
   horas: 14
@@ -109,6 +124,7 @@
 
 - arquivo: certificados/engenharia/fm2s-tratamento-de-nao-conformidades.pdf
   titulo: Tratamento de Não Conformidades (TNC)
+  curto: Tratamento de Não Conformidades
   instituicao: FM2S Educação e Consultoria
   data: 2026-04-14
   horas: 5
@@ -116,6 +132,7 @@
 
 - arquivo: certificados/engenharia/fm2s-smed-setup-rapido.pdf
   titulo: SMED – Setup Rápido
+  curto: SMED Setup Rápido
   instituicao: FM2S Educação e Consultoria
   data: 2026-04-13
   horas: 8
