@@ -194,8 +194,8 @@ def data_fmt(d):
 
 
 def data_key(c):
-    m = re.match(r"(\d{4})-(\d{1,2})", str(c.get("data", "")))
-    return (int(m.group(1)), int(m.group(2))) if m else (0, 0)
+    m = re.match(r"(\d{4})-(\d{1,2})(?:-(\d{1,2}))?", str(c.get("data", "")))
+    return (int(m.group(1)), int(m.group(2)), int(m.group(3) or 0)) if m else (0, 0, 0)
 
 
 # ------------------------------------------------------------------ miniatura
@@ -215,6 +215,9 @@ def miniatura(path):
     except Exception as e:  # noqa: BLE001
         print("sem miniatura:", path, e, file=sys.stderr)
         return None
+    w, h = im.size
+    if h > w:  # certificado em pé: a parte de cima é a que identifica
+        im = im.crop((0, 0, w, int(w / 1.42)))
     im.thumbnail((360, 360))
     buf = io.BytesIO()
     im.save(buf, "JPEG", quality=72)
@@ -314,9 +317,9 @@ def card_svg(c, delay):
         s = data_fmt(c["data"])
         parts.append(f'<text x="{fx + 18}" y="{fy}" fill="#cfe7f5" font-family="{SANS}" font-size="12.5">{s}</text>')
         fx += 18 + len(s) * 7 + 18
-    if c.get("horas"):
+    if c.get("horas") or c.get("carga"):
         parts.append(icon("clock", fx, fy - 11, 13, "#7dd3fc", 1.8))
-        s = f'{c["horas"]} h'
+        s = c.get("carga") or f'{c["horas"]} h'
         parts.append(f'<text x="{fx + 18}" y="{fy}" fill="#cfe7f5" font-family="{SANS}" font-size="12.5">{s}</text>')
     parts.append(f'<text x="{M + cw - 20}" y="{fy}" text-anchor="end" fill="{color}" font-family="{SANS}" '
                  f'font-size="12" font-weight="700" letter-spacing="1.2">VER CERTIFICADO →</text>')
@@ -486,10 +489,22 @@ def main():
                 slug += "-2"
             seen.add(slug)
             open(os.path.join(CARDS, f"{slug}.svg"), "w").write(card_svg(c, (i % 2) * 0.25 + (i // 2) * 0.2))
-            link = c.get("link_validacao") or "./" + c["arquivo"].replace(" ", "%20")
+            link = "./" + c["arquivo"].replace(" ", "%20")
             row.append(f'<a href="{link}"><img src="./assets/cards/{slug}.svg" width="49%" '
                        f'alt="{html.escape(c.get("titulo", ""))} — {html.escape(c.get("instituicao", ""))}"/></a>')
         md += row + ["", "</div>", ""]
+    if certs:
+        md += ["<br/>", "", "<details>", "<summary><b>📋 Lista completa e links de verificação</b></summary>", "",
+               "| Certificado | Instituição | Conclusão | Carga | Links |", "|---|---|---|---|---|"]
+        for cat in cats:
+            for c in sorted([c for c in certs if c["categoria"] == cat], key=data_key, reverse=True):
+                carga = c.get("carga") or (f'{c["horas"]} h' if c.get("horas") else "—")
+                links = f'[certificado](./{c["arquivo"].replace(" ", "%20")})'
+                if c.get("link_validacao"):
+                    links += f' · [verificar]({c["link_validacao"]})'
+                md.append(f'| {c.get("titulo", "")} | {c.get("instituicao", "—")} | {data_fmt(c.get("data")) or "—"} '
+                          f'| {carga} | {links} |')
+        md += ["", "</details>", ""]
     md += ["<br/>", "", '<div align="center">', "",
            f'<a href="{PROFILE}"><img src="./assets/voltar.svg" width="34%" alt="Voltar ao perfil"/></a>', "",
            f"<sub>Atualizado automaticamente · {date.today().strftime('%d/%m/%Y')}</sub>", "", "</div>", ""]

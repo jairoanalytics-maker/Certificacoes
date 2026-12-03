@@ -14,4 +14,109 @@
 # Se você subir um arquivo e não colocar aqui, ele aparece mesmo assim,
 # usando o nome do arquivo como título.
 
-[]
+# ------------------------------------------------------------ TI
+- arquivo: certificados/ti/dio-dashboard-porsche-agentes-de-ia.pdf
+  titulo: Criando uma Dashboard da Porsche com Agentes de IA
+  instituicao: DIO
+  data: 2026-12-02
+  horas: 2
+
+- arquivo: certificados/ti/dio-principios-do-git-e-github.pdf
+  titulo: Princípios do Git e GitHub
+  instituicao: DIO
+  data: 2026-12-01
+  horas: 1
+
+- arquivo: certificados/ti/dio-fundamentos-da-ia-moderna.pdf
+  titulo: "Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes"
+  instituicao: DIO
+  data: 2026-11-29
+  horas: 2
+
+- arquivo: certificados/ti/itau-dio-bootcamp-java-com-ia.pdf
+  titulo: Bootcamp Itaú – Java com Inteligência Artificial (boas-vindas)
+  instituicao: Itaú · DIO
+  data: 2026-11-28
+  horas: 1
+
+- arquivo: certificados/ti/fm2s-power-bi.pdf
+  titulo: Power BI
+  instituicao: FM2S Educação e Consultoria
+  data: 2026-11-16
+  horas: 17
+  link_validacao: https://ead.fm2s.com.br/verify/6ce90f2d79e410af5250f37ada14c18769645ac0
+
+- arquivo: certificados/ti/wolfram-visual-explorations-in-data-science.pdf
+  titulo: Visual Explorations in Data Science
+  instituicao: Wolfram U
+  data: 2026-10
+  horas: 4
+
+- arquivo: certificados/ti/wolfram-visual-exploration-of-data-level-1.pdf
+  titulo: Visual Exploration of Data — Level 1
+  instituicao: Wolfram U
+  data: 2026-10
+  horas: 4
+
+- arquivo: certificados/ti/fgv-ia-generativa-e-chatgpt.pdf
+  titulo: "IA Generativa e o ChatGPT: Potencializando o Trabalho e Ganhando Eficiência"
+  instituicao: FGV Online
+  data: 2026-09-28
+  horas: 1
+
+- arquivo: certificados/ti/helsinki-elements-of-ai.jpg
+  titulo: Elements of AI
+  instituicao: University of Helsinki · MinnaLearn
+  data: 2026-09-22
+  carga: 2 ECTS
+  link_validacao: https://certificates.mooc.fi/validate/1xq9cshxb5i
+
+# ------------------------------------------------------------ Engenharia de Produção
+- arquivo: certificados/engenharia/fm2s-lean-seis-sigma-green-belt.pdf
+  titulo: Certificação Lean Seis Sigma Green Belt
+  instituicao: FM2S Educação e Consultoria
+  data: 2026-09-09
+  horas: 60
+  link_validacao: https://ead.fm2s.com.br/verify/c454c6de8be2eca6d17d1c4139df25df25ef1a28
+
+- arquivo: certificados/engenharia/fm2s-comunicacao-assertiva.pdf
+  titulo: Comunicação Assertiva
+  instituicao: FM2S Educação e Consultoria
+  data: 2026-09-09
+  horas: 8
+  link_validacao: https://ead.fm2s.com.br/verify/3c8b9abbf9ae1726ea07803373cabc8c617771bb
+
+- arquivo: certificados/engenharia/fm2s-gestao-de-processos.pdf
+  titulo: Gestão de Processos
+  instituicao: FM2S Educação e Consultoria
+  data: 2026-09-08
+  horas: 15
+  link_validacao: https://ead.fm2s.com.br/verify/40abcb3549690120a081232eb7b2bdc39a809f6f
+
+- arquivo: certificados/engenharia/fm2s-oee.pdf
+  titulo: OEE – Indicador de Efetividade Global
+  instituicao: FM2S Educação e Consultoria
+  data: 2026-09-08
+  horas: 9
+  link_validacao: https://ead.fm2s.com.br/verify/1fbe5572f563d9d8f16a248c0a7db52f7ef18f5b
+
+- arquivo: certificados/engenharia/fm2s-programa-5s.pdf
+  titulo: Programa 5S
+  instituicao: FM2S Educação e Consultoria
+  data: 2026-09-08
+  horas: 14
+  link_validacao: https://ead.fm2s.com.br/verify/b8623372a363b3094517b780ad6cb0d1e58ec4d9
+
+- arquivo: certificados/engenharia/fm2s-tratamento-de-nao-conformidades.pdf
+  titulo: Tratamento de Não Conformidades (TNC)
+  instituicao: FM2S Educação e Consultoria
+  data: 2026-04-14
+  horas: 5
+  link_validacao: https://ead.fm2s.com.br/verify/e79a50bd6b4392b097552ebe21495439319e5f0c
+
+- arquivo: certificados/engenharia/fm2s-smed-setup-rapido.pdf
+  titulo: SMED – Setup Rápido
+  instituicao: FM2S Educação e Consultoria
+  data: 2026-04-13
+  horas: 8
+  link_validacao: https://ead.fm2s.com.br/verify/4ce6baaea1403269e5cf8d32414589b046f528ce
