@@ -1,0 +1,17 @@
+# Dados de cada certificado. O arquivo vai na pasta da categoria:
+#   certificados/ti/          → Certificados de TI
+#   certificados/engenharia/  → Engenharia de Produção
+#
+# Modelo (copie, cole e preencha; só "arquivo" e "titulo" são obrigatórios):
+#
+# - arquivo: certificados/ti/nome-do-arquivo.pdf
+#   titulo: Nome do curso
+#   instituicao: Nome da instituição
+#   data: 2025-08          # ano-mês de conclusão
+#   horas: 40              # carga horária
+#   link_validacao: https://...   # opcional: link oficial de verificação
+#
+# Se você subir um arquivo e não colocar aqui, ele aparece mesmo assim,
+# usando o nome do arquivo como título.
+
+[]
