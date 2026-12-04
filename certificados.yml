@@ -23,6 +23,14 @@
   data: 2026-12-02
   horas: 2
 
+- arquivo: certificados/ti/dsa-fundamentos-de-data-science-e-ia.pdf
+  titulo: Fundamentos de Data Science e Inteligência Artificial
+  curto: Data Science e IA
+  instituicao: Data Science Academy
+  data: 2026-12-01
+  horas: 24
+  link_validacao: https://mycourse.app/Cm3lnpPzmqVKmZak0
+
 - arquivo: certificados/ti/dio-principios-do-git-e-github.pdf
   titulo: Princípios do Git e GitHub
   curto: Git e GitHub
