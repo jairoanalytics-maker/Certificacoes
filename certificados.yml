@@ -1,6 +1,7 @@
 # Dados de cada certificado. O arquivo vai na pasta da categoria:
 #   certificados/ti/          → Certificados de TI
 #   certificados/engenharia/  → Engenharia de Produção
+#   certificados/internacional/ → Certificados Internacionais
 #
 # Modelo (copie, cole e preencha; só "arquivo" e "titulo" são obrigatórios):
 #
@@ -60,34 +61,12 @@
   horas: 17
   link_validacao: https://ead.fm2s.com.br/verify/6ce90f2d79e410af5250f37ada14c18769645ac0
 
-- arquivo: certificados/ti/wolfram-visual-explorations-in-data-science.pdf
-  titulo: Visual Explorations in Data Science
-  curto: Visual Data Science
-  instituicao: Wolfram U
-  data: 2026-10
-  horas: 4
-
-- arquivo: certificados/ti/wolfram-visual-exploration-of-data-level-1.pdf
-  titulo: Visual Exploration of Data — Level 1
-  curto: Visual Exploration of Data · L1
-  instituicao: Wolfram U
-  data: 2026-10
-  horas: 4
-
 - arquivo: certificados/ti/fgv-ia-generativa-e-chatgpt.pdf
   titulo: "IA Generativa e o ChatGPT: Potencializando o Trabalho e Ganhando Eficiência"
   curto: IA Generativa e ChatGPT
   instituicao: FGV Online
   data: 2026-09-28
   horas: 1
-
-- arquivo: certificados/ti/helsinki-elements-of-ai.jpg
-  titulo: Elements of AI
-  curto: Elements of AI
-  instituicao: University of Helsinki · MinnaLearn
-  data: 2026-09-22
-  carga: 2 ECTS
-  link_validacao: https://certificates.mooc.fi/validate/1xq9cshxb5i
 
 # ------------------------------------------------------------ Engenharia de Produção
 - arquivo: certificados/engenharia/fm2s-lean-seis-sigma-green-belt.pdf
@@ -145,3 +124,26 @@
   data: 2026-04-13
   horas: 8
   link_validacao: https://ead.fm2s.com.br/verify/4ce6baaea1403269e5cf8d32414589b046f528ce
+
+# ------------------------------------------------------------ Internacionais
+- arquivo: certificados/internacional/wolfram-visual-explorations-in-data-science.pdf
+  titulo: Visual Explorations in Data Science
+  curto: Visual Data Science
+  instituicao: Wolfram U
+  data: 2026-10
+  horas: 4
+
+- arquivo: certificados/internacional/wolfram-visual-exploration-of-data-level-1.pdf
+  titulo: Visual Exploration of Data — Level 1
+  curto: Visual Exploration of Data · L1
+  instituicao: Wolfram U
+  data: 2026-10
+  horas: 4
+
+- arquivo: certificados/internacional/helsinki-elements-of-ai.jpg
+  titulo: Elements of AI
+  curto: Elements of AI
+  instituicao: University of Helsinki · MinnaLearn
+  data: 2026-09-22
+  carga: 2 ECTS
+  link_validacao: https://certificates.mooc.fi/validate/1xq9cshxb5i

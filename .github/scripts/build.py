@@ -25,6 +25,7 @@ CATEGORIAS = {
     # pasta: (título nas letras HUD, nome normal, cor, ícone)
     "ti":         ("CERTIFICADOS DE TI", "Certificados de TI", "#22d3ee", "chip"),
     "engenharia": ("ENGENHARIA DE PRODUÇÃO", "Engenharia de Produção", "#fbbf24", "gear"),
+    "internacional": ("CERTIFICADOS INTERNACIONAIS", "Certificados Internacionais", "#a78bfa", "globe"),
     "outros":     ("OUTROS CURSOS", "Outros cursos", "#94a3b8", "star"),
 }
 
@@ -134,6 +135,8 @@ ICONS = {
     "star": '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>',
     "cal": '<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/>',
     "clock": '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+    "globe": '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.8 5.2 3.8 8.5s-1.2 6.1-3.8 8.5'
+             'M12 3.5C9.4 5.9 8.2 8.7 8.2 12s1.2 6.1 3.8 8.5"/>',
     "inst": '<path d="M3 9.5L12 4l9 5.5"/><path d="M5.5 10v8M10 10v8M14 10v8M18.5 10v8M3.5 20.5h17"/>',
 }
 

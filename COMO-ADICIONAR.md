@@ -8,6 +8,7 @@ A página se monta sozinha. Você só precisa subir o arquivo e, se quiser, pree
 |---|---|
 | Certificados de TI | `certificados/ti/` |
 | Engenharia de Produção | `certificados/engenharia/` |
+| Certificados Internacionais | `certificados/internacional/` |
 
 No GitHub: abra a pasta → **Add file** → **Upload files** → arraste o PDF (ou PNG/JPG) → **Commit changes**.
 
