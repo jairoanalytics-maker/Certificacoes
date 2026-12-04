@@ -13,6 +13,7 @@
 <div align="center">
 
 <a href="./certificados/ti/dio-dashboard-porsche-agentes-de-ia.pdf"><img src="./assets/cards/criando-uma-dashboard-da-porsche-com-agentes-de-ia.svg" width="49%" alt="Criando uma Dashboard da Porsche com Agentes de IA — DIO"/></a>
+<a href="./certificados/ti/dsa-fundamentos-de-data-science-e-ia.pdf"><img src="./assets/cards/fundamentos-de-data-science-e-inteligencia-artificial.svg" width="49%" alt="Fundamentos de Data Science e Inteligência Artificial — Data Science Academy"/></a>
 <a href="./certificados/ti/dio-principios-do-git-e-github.pdf"><img src="./assets/cards/principios-do-git-e-github.svg" width="49%" alt="Princípios do Git e GitHub — DIO"/></a>
 <a href="./certificados/ti/dio-fundamentos-da-ia-moderna.pdf"><img src="./assets/cards/fundamentos-da-ia-moderna-machine-learning-llms-ia-generativ.svg" width="49%" alt="Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes — DIO"/></a>
 <a href="./certificados/ti/itau-dio-bootcamp-java-com-ia.pdf"><img src="./assets/cards/bootcamp-itau-java-com-inteligencia-artificial-boas-vindas.svg" width="49%" alt="Bootcamp Itaú – Java com Inteligência Artificial (boas-vindas) — Itaú · DIO"/></a>
@@ -48,6 +49,7 @@
 | Certificado | Instituição | Conclusão | Carga | Links |
 |---|---|---|---|---|
 | Criando uma Dashboard da Porsche com Agentes de IA | DIO | dez 2026 | 2 h | [certificado](./certificados/ti/dio-dashboard-porsche-agentes-de-ia.pdf) |
+| Fundamentos de Data Science e Inteligência Artificial | Data Science Academy | dez 2026 | 24 h | [certificado](./certificados/ti/dsa-fundamentos-de-data-science-e-ia.pdf) · [verificar](https://mycourse.app/Cm3lnpPzmqVKmZak0) |
 | Princípios do Git e GitHub | DIO | dez 2026 | 1 h | [certificado](./certificados/ti/dio-principios-do-git-e-github.pdf) |
 | Fundamentos da IA Moderna: Machine Learning, LLMs, IA Generativa e Agentes | DIO | nov 2026 | 2 h | [certificado](./certificados/ti/dio-fundamentos-da-ia-moderna.pdf) |
 | Bootcamp Itaú – Java com Inteligência Artificial (boas-vindas) | Itaú · DIO | nov 2026 | 1 h | [certificado](./certificados/ti/itau-dio-bootcamp-java-com-ia.pdf) |
@@ -72,6 +74,6 @@
 
 <a href="https://github.com/jairoanalytics-maker"><img src="./assets/voltar.svg" width="34%" alt="Voltar ao perfil"/></a>
 
-<sub>Atualizado automaticamente · 03/12/2026</sub>
+<sub>Atualizado automaticamente · 04/12/2026</sub>
 
 </div>
