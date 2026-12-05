@@ -17,6 +17,14 @@
 # usando o nome do arquivo como título.
 
 # ------------------------------------------------------------ TI
+- arquivo: certificados/ti/dsa-fundamentos-de-engenharia-de-dados.pdf
+  titulo: Fundamentos de Engenharia de Dados
+  curto: Engenharia de Dados
+  instituicao: Data Science Academy
+  data: 2026-12-05
+  horas: 24
+  link_validacao: https://mycourse.app/B6dhcVH25seadhCQH
+
 - arquivo: certificados/ti/dio-dashboard-porsche-agentes-de-ia.pdf
   titulo: Criando uma Dashboard da Porsche com Agentes de IA
   curto: Dashboard com Agentes de IA

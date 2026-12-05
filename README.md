@@ -12,6 +12,7 @@
 
 <div align="center">
 
+<a href="./certificados/ti/dsa-fundamentos-de-engenharia-de-dados.pdf"><img src="./assets/cards/fundamentos-de-engenharia-de-dados.svg" width="49%" alt="Fundamentos de Engenharia de Dados — Data Science Academy"/></a>
 <a href="./certificados/ti/dio-dashboard-porsche-agentes-de-ia.pdf"><img src="./assets/cards/criando-uma-dashboard-da-porsche-com-agentes-de-ia.svg" width="49%" alt="Criando uma Dashboard da Porsche com Agentes de IA — DIO"/></a>
 <a href="./certificados/ti/dsa-fundamentos-de-data-science-e-ia.pdf"><img src="./assets/cards/fundamentos-de-data-science-e-inteligencia-artificial.svg" width="49%" alt="Fundamentos de Data Science e Inteligência Artificial — Data Science Academy"/></a>
 <a href="./certificados/ti/dio-principios-do-git-e-github.pdf"><img src="./assets/cards/principios-do-git-e-github.svg" width="49%" alt="Princípios do Git e GitHub — DIO"/></a>
@@ -57,6 +58,7 @@
 
 | Certificado | Instituição | Conclusão | Carga | Links |
 |---|---|---|---|---|
+| Fundamentos de Engenharia de Dados | Data Science Academy | dez 2026 | 24 h | [certificado](./certificados/ti/dsa-fundamentos-de-engenharia-de-dados.pdf) · [verificar](https://mycourse.app/B6dhcVH25seadhCQH) |
 | Criando uma Dashboard da Porsche com Agentes de IA | DIO | dez 2026 | 2 h | [certificado](./certificados/ti/dio-dashboard-porsche-agentes-de-ia.pdf) |
 | Fundamentos de Data Science e Inteligência Artificial | Data Science Academy | dez 2026 | 24 h | [certificado](./certificados/ti/dsa-fundamentos-de-data-science-e-ia.pdf) · [verificar](https://mycourse.app/Cm3lnpPzmqVKmZak0) |
 | Princípios do Git e GitHub | DIO | dez 2026 | 1 h | [certificado](./certificados/ti/dio-principios-do-git-e-github.pdf) |
@@ -83,6 +85,6 @@
 
 <a href="https://github.com/jairoanalytics-maker"><img src="./assets/voltar.svg" width="34%" alt="Voltar ao perfil"/></a>
 
-<sub>Atualizado automaticamente · 04/12/2026</sub>
+<sub>Atualizado automaticamente · 05/12/2026</sub>
 
 </div>
